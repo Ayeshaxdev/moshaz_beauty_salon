@@ -1,0 +1,2246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moshaz Beauty Salon | Premier Beauty & Spa in Rawalpindi & Islamabad</title>
+    <meta name="description" content="Moshaz Beauty Salon - 21+ years of beauty excellence in Rawalpindi & Islamabad. Specializing in Bridal Makeup, Party Makeup, HydraFacial, Keratin Treatments, Spa Massage & Nail Art. Branches in Chaklala Scheme 3 & Bahria Town Phase 4.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #9B4F6F;
+            --primary-hover: #833D58;
+            --primary-dark: #5C2A40;
+            --primary-light: #C27896;
+            --accent: #E8D5E2;
+            --accent-soft: #F5EBF2;
+            --accent-glow: #FDF7FA;
+            --bg-page: #FFF0F5;
+            --card-bg: #FFFFFF;
+            --text-dark: #2A1E2A;
+            --text-muted: #6B5B65;
+            --gold: #C5A059;
+            --gold-light: #F8F3E6;
+            --border-color: #EBD5E1;
+            --shadow-sm: 0 4px 12px rgba(155, 79, 111, 0.06);
+            --shadow-md: 0 8px 24px rgba(155, 79, 111, 0.1);
+            --shadow-lg: 0 16px 40px rgba(155, 79, 111, 0.15);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .preview-banner {
+            background: linear-gradient(90deg, #9B4F6F 0%, #7A3A54 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 16px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            position: relative;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .preview-banner i {
+            font-size: 1rem;
+            color: var(--accent);
+        }
+
+        .top-bar {
+            background-color: #2A1E2A;
+            color: #E8D5E2;
+            padding: 8px 5%;
+            font-size: 0.825rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 1px solid rgba(232, 213, 226, 0.15);
+        }
+
+        .top-bar-info {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-info span, .top-bar-info a {
+            color: #E8D5E2;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+        .top-bar-info a:hover {
+            color: #FFFFFF;
+        }
+
+        .top-bar-social {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .top-bar-social a {
+            color: #E8D5E2;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .top-bar-social a:hover {
+            background: var(--primary);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            padding: 16px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 1.35rem;
+            box-shadow: 0 4px 12px rgba(155, 79, 111, 0.3);
+        }
+
+        .brand-text-container {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            line-height: 1.1;
+            letter-spacing: -0.5px;
+        }
+
+        .brand-subtitle {
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 4px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .badge-est {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 26px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            outline: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(155, 79, 111, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(155, 79, 111, 0.4);
+            background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-dark) 100%);
+        }
+
+        .btn-secondary {
+            background-color: #ffffff;
+            color: var(--primary-dark);
+            border: 2px solid var(--primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--accent-soft);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            cursor: pointer;
+        }
+
+        .hero {
+            position: relative;
+            padding: 80px 5% 100px;
+            background: linear-gradient(135deg, rgba(255, 240, 245, 0.92) 0%, rgba(232, 213, 226, 0.65) 100%),
+                        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .tagline-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #FFFFFF;
+            color: var(--primary-dark);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .tagline-badge i {
+            color: var(--gold);
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            line-height: 1.15;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-title span {
+            color: var(--primary);
+            font-style: italic;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 620px;
+            font-weight: 400;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(155, 79, 111, 0.2);
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 0.825rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(16px);
+            padding: 32px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            position: relative;
+        }
+
+        .hero-card-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .hero-card-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--accent);
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+        }
+
+        .hero-card-title {
+            font-size: 1.25rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+
+        .quick-branch-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .quick-branch-item {
+            padding: 14px;
+            background-color: var(--accent-glow);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .quick-branch-item:hover {
+            border-color: var(--primary-light);
+            transform: translateX(4px);
+        }
+
+        .quick-branch-name {
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .quick-branch-name span {
+            font-size: 0.75rem;
+            background: var(--primary);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+
+        .quick-branch-address {
+            font-size: 0.825rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .quick-branch-phone {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .section {
+            padding: 90px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+        }
+
+        .section-subtitle {
+            color: var(--primary);
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-color);
+            color: var(--text-dark);
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+            box-shadow: 0 4px 14px rgba(155, 79, 111, 0.25);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 28px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-md);
+            padding: 30px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-light);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-icon-wrapper {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background-color: var(--accent-soft);
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon-wrapper {
+            background-color: var(--primary);
+            color: #FFFFFF;
+        }
+
+        .service-category-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .service-description {
+            color: var(--text-muted);
+            font-size: 0.925rem;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-bottom: 20px;
+            padding-top: 14px;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        .service-features li {
+            font-size: 0.85rem;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .service-features li i {
+            color: var(--primary);
+            font-size: 0.75rem;
+        }
+
+        .service-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+        }
+
+        .service-badge {
+            background-color: var(--gold-light);
+            color: #8C6212;
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-weight: 600;
+            border: 1px solid rgba(197, 160, 89, 0.3);
+        }
+
+        .about-section {
+            background-color: #FFFFFF;
+            position: relative;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-img-main {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            object-fit: cover;
+            height: 480px;
+        }
+
+        .about-experience-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: #ffffff;
+            padding: 24px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            max-width: 180px;
+        }
+
+        .about-exp-years {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .about-exp-text {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+            font-weight: 600;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .about-highlight-box {
+            background-color: var(--bg-page);
+            padding: 18px;
+            border-radius: var(--radius-sm);
+            border-left: 4px solid var(--primary);
+        }
+
+        .about-highlight-box h4 {
+            color: var(--primary-dark);
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+
+        .about-highlight-box p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .locations-section {
+            background-color: var(--bg-page);
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .location-card {
+            background: #FFFFFF;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .location-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .location-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: #ffffff;
+            padding: 24px 28px;
+            position: relative;
+        }
+
+        .location-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 6px;
+        }
+
+        .location-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .location-body {
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            flex-grow: 1;
+        }
+
+        .location-info-item {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .location-info-item i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-top: 3px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .location-info-text {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .location-info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .location-map-placeholder {
+            height: 180px;
+            background: linear-gradient(135deg, #F3E8EF 0%, #EBD5E1 100%);
+            border-radius: var(--radius-md);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: var(--primary-dark);
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            border: 1px dashed var(--primary-light);
+            transition: var(--transition);
+        }
+
+        .location-map-placeholder:hover {
+            background: linear-gradient(135deg, #EBD5E1 0%, #E2C2D4 100%);
+        }
+
+        .location-map-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .location-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .testimonials-section {
+            background-color: #FFFFFF;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: var(--bg-page);
+            padding: 30px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .rating {
+            color: var(--gold);
+            font-size: 0.9rem;
+            margin-bottom: 14px;
+            display: flex;
+            gap: 4px;
+        }
+
+        .testimonial-text {
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: 20px;
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .client-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .client-details h5 {
+            font-size: 0.95rem;
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+
+        .client-details span {
+            font-size: 0.775rem;
+            color: var(--text-muted);
+        }
+
+        .contact-section {
+            background-color: var(--bg-page);
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .contact-info-card {
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .contact-info-card h3 {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+
+        .contact-info-card p {
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            font-size: 0.95rem;
+        }
+
+        .branch-quick-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .b-info-box {
+            padding: 16px;
+            background-color: var(--accent-glow);
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--primary);
+        }
+
+        .b-info-box h5 {
+            font-size: 1.05rem;
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+        }
+
+        .b-info-box p {
+            margin-bottom: 6px;
+            font-size: 0.875rem;
+            color: var(--text-dark);
+        }
+
+        .booking-form-card {
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .booking-form-card h3 {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .booking-form-card p {
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            font-size: 0.9rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.925rem;
+            color: var(--text-dark);
+            background-color: #FAFAFA;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background-color: #FFFFFF;
+            box-shadow: 0 0 0 3px rgba(155, 79, 111, 0.15);
+        }
+
+        select.form-control {
+            cursor: pointer;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            padding: 14px;
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+
+        .form-alert {
+            display: none;
+            padding: 14px;
+            border-radius: var(--radius-sm);
+            background-color: #E6F4EA;
+            color: #137333;
+            border: 1px solid #CEEAD6;
+            margin-top: 16px;
+            font-size: 0.9rem;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hours-notice {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            padding: 14px 20px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-top: 24px;
+        }
+
+        .hours-notice i {
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+
+        .footer {
+            background-color: #1F151B;
+            color: #E8D5E2;
+            padding: 70px 5% 30px;
+            border-top: 4px solid var(--primary);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h4 {
+            color: #FFFFFF;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: var(--primary);
+        }
+
+        .footer-about p {
+            color: #BBA9B5;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #BBA9B5;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: #FFFFFF;
+            transform: translateX(4px);
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 0.875rem;
+            color: #BBA9B5;
+        }
+
+        .footer-contact-item i {
+            color: var(--primary-light);
+            margin-top: 3px;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 24px;
+            border-top: 1px solid rgba(232, 213, 226, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+            color: #9A8794;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-bottom-links a {
+            color: #9A8794;
+            text-decoration: none;
+        }
+
+        .footer-bottom-links a:hover {
+            color: #FFFFFF;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-container, .about-container, .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background-color: #FFFFFF;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 30px;
+                gap: 20px;
+                transition: var(--transition);
+                box-shadow: var(--shadow-lg);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-link {
+                font-size: 1.1rem;
+            }
+
+            .nav-cta {
+                width: 100%;
+                text-align: center;
+            }
+
+            .top-bar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 50px 5% 60px;
+            }
+
+            .hero-title {
+                font-size: 2.1rem;
+            }
+
+            .section {
+                padding: 60px 5%;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full-width {
+                grid-column: span 1;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .locations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Banner -->
+    <div class="preview-banner">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        <span>Preview created by Ayesha Waseem — This is a demonstration of what your website could look like.</span>
+    </div>
+
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-crown"></i> 21+ Years of Beauty Excellence (Est. 2004)</span>
+            <span><i class="fa-solid fa-clock"></i> Hours: Contact for hours</span>
+            <a href="tel:+923314555534"><i class="fa-solid fa-phone"></i> Scheme 3: 0331-4555534</a>
+            <a href="tel:03205083620"><i class="fa-solid fa-phone"></i> Bahria: 0320-5083620</a>
+        </div>
+        <div class="top-bar-social">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="brand-logo">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-gem"></i>
+                </div>
+                <div class="brand-text-container">
+                    <span class="brand-title">Moshaz</span>
+                    <span class="brand-subtitle">Beauty Salon & Spa</span>
+                </div>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#locations" class="nav-link">Locations</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact & Book</a></li>
+                <li class="nav-cta">
+                    <a href="#booking" class="btn btn-primary"><i class="fa-regular fa-calendar-check"></i> Book Now</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="tagline-badge">
+                        <i class="fa-solid fa-star"></i> Rawalpindi & Islamabad's Premier Beauty Sanctuary
+                    </div>
+                    <h1 class="hero-title">Timeless Elegance & <span>Bespoke Beauty</span> Craftsmanship</h1>
+                    <p class="hero-subtitle">
+                        For over 21 years, Moshaz Beauty Salon has been the golden standard in luxury bridal makeups, custom hair styling, advanced HydraFacials, and soothing spa therapies across Rawalpindi and Islamabad.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-days"></i> Book Appointment</a>
+                        <a href="#services" class="btn btn-secondary"><i class="fa-solid fa-sparkles"></i> View All Services</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">21+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Prime Locations</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15k+</span>
+                            <span class="stat-label">Happy Brides & Clients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-card-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h3 class="hero-card-title">Two Twin-City Branches</h3>
+                            <p style="font-size: 0.825rem; color: var(--text-muted);">Serving Rawalpindi & Islamabad</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-branch-list">
+                        <div class="quick-branch-item">
+                            <div class="quick-branch-name">
+                                Chaklala Scheme 3 <span>Rawalpindi</span>
+                            </div>
+                            <div class="quick-branch-address">
+                                House#170, Street 9, Chaklala Housing Scheme 3
+                            </div>
+                            <a href="tel:+923314555534" class="quick-branch-phone">
+                                <i class="fa-solid fa-phone"></i> +92 331 4555534 | 051-8435359
+                            </a>
+                        </div>
+
+                        <div class="quick-branch-item">
+                            <div class="quick-branch-name">
+                                Bahria Town Phase 4 <span>Islamabad</span>
+                            </div>
+                            <div class="quick-branch-address">
+                                Al-masoom Complex, Civic Center Bahria Town
+                            </div>
+                            <a href="tel:03205083620" class="quick-branch-phone">
+                                <i class="fa-solid fa-phone"></i> 0320-5083620 | 051-2724137
+                            </a>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 20px; text-align: center;">
+                        <span class="badge-est"><i class="fa-solid fa-shield-heart"></i> Certified Hygiene & Premium Products</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="section-header">
+                <span class="section-subtitle">Our Pampering Menu</span>
+                <h2 class="section-title">Signature Beauty Services</h2>
+                <p class="section-desc">
+                    Explore our full range of hair, skin, spa, nail, and makeup treatments delivered by certified beauty specialists.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-grip"></i> All Services</button>
+                <button class="filter-btn" data-filter="makeup"><i class="fa-solid fa-wand-magic-sparkles"></i> Makeup</button>
+                <button class="filter-btn" data-filter="hair"><i class="fa-solid fa-scissors"></i> Hair Care</button>
+                <button class="filter-btn" data-filter="facial"><i class="fa-solid fa-droplet"></i> Facials & Skin</button>
+                <button class="filter-btn" data-filter="spa"><i class="fa-solid fa-spa"></i> Spa & Body</button>
+                <button class="filter-btn" data-filter="nails"><i class="fa-solid fa-hand-sparkles"></i> Nails</button>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid">
+
+                <!-- MAKEUP -->
+                <div class="service-card" data-category="makeup">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <span class="service-category-tag">Makeup</span>
+                    <h3 class="service-title">Bridal Makeup</h3>
+                    <p class="service-description">
+                        Exquisite, long-lasting HD & Airbrush bridal makeup tailored to illuminate your natural grace. Includes dupatta setting, luxury lashes & hair styling.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Customized Bridal Consultation</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Premium HD Global Products</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Complete Hair & Jewelry Setting</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge"><i class="fa-solid fa-heart"></i> Signature Look</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="makeup">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <span class="service-category-tag">Makeup</span>
+                    <h3 class="service-title">Party Makeup</h3>
+                    <p class="service-description">
+                        Glamorous, radiant party looks designed for weddings, evening galas, and special occasions. Flawless skin finish with customized eyes & lips.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Glowy & Contour Finish</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Customized Eye Styling</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Includes Express Blowdry</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Twin-City Favorite</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="makeup">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <span class="service-category-tag">Makeup</span>
+                    <h3 class="service-title">Event & Mehndi Makeup</h3>
+                    <p class="service-description">
+                        Vibrant, fresh, and camera-ready makeup specially designed for Barat, Valima, Mehndi, Mayun, and corporate celebrations.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Sweat-proof & Long-wear</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Theme & Outfit Matching</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Complementary Lash Application</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Custom Theme</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <!-- HAIR -->
+                <div class="service-card" data-category="hair">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <span class="service-category-tag">Hair Care</span>
+                    <h3 class="service-title">Keratin & Hair Treatment</h3>
+                    <p class="service-description">
+                        Revolutionary anti-frizz smoothing and deep structural repair that leaves your hair silky, manageable, and mirror-shiny for months.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Eliminates 95% Frizz</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Deep Cuticle Reconstruction</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Safe & Nourishing Ingredients</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Transformational</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="hair">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                    <span class="service-category-tag">Hair Styling</span>
+                    <h3 class="service-title">Hair Styling & Hair Dressing</h3>
+                    <p class="service-description">
+                        From classic elegant updos and intricate traditional braids to red-carpet Hollywood waves, volumizing blowouts, and modern updos.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Updos & Glam Blowouts</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Heat Shield Protection</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Long-lasting Flexible Hold</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">All Hair Types</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="hair">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-ribbon"></i>
+                    </div>
+                    <span class="service-category-tag">Hair Care</span>
+                    <h3 class="service-title">Hair Extensions & Hair Dye</h3>
+                    <p class="service-description">
+                        100% natural human hair extensions for instant length & volume, plus custom Balayage, Ombré, Highlights & full grey coverage.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Seamless Natural Match</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Low-Damage Lightening</li>
+                        <li><i class="fa-solid fa-circle-check"></i> International Color Brands</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Color Specialist</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <!-- FACIAL -->
+                <div class="service-card" data-category="facial">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <span class="service-category-tag">Skin Care</span>
+                    <h3 class="service-title">HydraFacial</h3>
+                    <p class="service-description">
+                        Advanced medical-grade skin treatment combining deep cleansing, gentle exfoliation, painless pore extraction, and intense antioxidant hydration.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Instant Glass Skin Glow</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Deep Pore Extraction</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Zero Downtime</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge"><i class="fa-solid fa-star"></i> Top Rated</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="facial">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <span class="service-category-tag">Skin Care</span>
+                    <h3 class="service-title">Custom Facials</h3>
+                    <p class="service-description">
+                        Customized anti-aging, vitamin C brightening, gold radiance, and herbal skin polishing facials crafted to restore youthful clarity.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Tailored Skin Diagnosis</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Relaxing Face & Neck Massage</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Hydrating Botanical Serums</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Skin Refresh</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <!-- SPA -->
+                <div class="service-card" data-category="spa">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-spa"></i>
+                    </div>
+                    <span class="service-category-tag">Spa & Wellness</span>
+                    <h3 class="service-title">Spa Massage & Full Body Massage</h3>
+                    <p class="service-description">
+                        Melt away stress with our soothing aromatherapy, Swedish, and deep tissue full body massage therapies conducted in tranquil private suites.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Essential Organic Oils</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Deep Muscle Relief</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Private Serene Setting</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Rejuvenating</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="spa">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-feather"></i>
+                    </div>
+                    <span class="service-category-tag">Body Care</span>
+                    <h3 class="service-title">Waxing</h3>
+                    <p class="service-description">
+                        Hygienic, gentle, and smooth body hair removal using premium Rica and herbal waxes that leave your skin soft, supple, and stubble-free.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Strict Single-use Hygiene</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Sensitive Skin Formula</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Full Body & Targeted Options</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Hygienic Care</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <!-- NAILS -->
+                <div class="service-card" data-category="nails">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-hand-sparkles"></i>
+                    </div>
+                    <span class="service-category-tag">Nail Studio</span>
+                    <h3 class="service-title">Manicure & Pedicure</h3>
+                    <p class="service-description">
+                        Luxurious hand & foot care featuring deep exfoliation, soothing paraffin treatments, cuticle care, and relaxing reflexology massages.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Exfoliating Herbal Scrub</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Sterilized Tools</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Long-wear Gel Polish</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Pamper Essential</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="nails">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-paintbrush"></i>
+                    </div>
+                    <span class="service-category-tag">Nail Studio</span>
+                    <h3 class="service-title">Nail Art</h3>
+                    <p class="service-description">
+                        Custom acrylic & gel nail extensions, delicate French tips, ombre gradients, 3D embellishments, and custom hand-painted nail artwork.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Acrylic & Gel Extensions</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Custom Hand-Painted Art</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Chip-Resistant Gloss</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-badge">Creative Studio</span>
+                        <a href="#booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.85rem;">Book</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section about-section">
+            <div class="about-container">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80" alt="Moshaz Beauty Salon Interior" class="about-img-main">
+                    <div class="about-experience-badge">
+                        <div class="about-exp-years">21+</div>
+                        <div class="about-exp-text">Years Experience</div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-subtitle">Founded in 2004</span>
+                    <h2 class="section-title">21+ Years of Defining Twin-City Beauty Standards</h2>
+                    <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">
+                        Established in 2004, Moshaz Beauty Salon has grown into one of the most trusted and celebrated beauty destinations across Rawalpindi and Islamabad. Built on a foundation of artistic integrity, strict hygienic protocols, and warm client hospitality.
+                    </p>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">
+                        Over two decades, we have transformed thousands of brides and beauty enthusiasts. Whether it is your big wedding day or a relaxing weekend spa retreat, our master artists bring unmatched precision and passion to every service.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="about-highlight-box">
+                            <h4><i class="fa-solid fa-award" style="color: var(--primary);"></i> Certified Specialists</h4>
+                            <p>Internationally trained beauticians and stylists skilled in modern trends.</p>
+                        </div>
+
+                        <div class="about-highlight-box">
+                            <h4><i class="fa-solid fa-shield-virus" style="color: var(--primary);"></i> Strict Hygiene</h4>
+                            <p>Medical-grade equipment sterilization and single-use tools for safety.</p>
+                        </div>
+
+                        <div class="about-highlight-box">
+                            <h4><i class="fa-solid fa-pump-soap" style="color: var(--primary);"></i> Premium Brands</h4>
+                            <p>We use only top-tier global beauty, hair, and skincare brands.</p>
+                        </div>
+
+                        <div class="about-highlight-box">
+                            <h4><i class="fa-solid fa-map-location-dot" style="color: var(--primary);"></i> 2 Prime Branches</h4>
+                            <p>Conveniently located in Chaklala Scheme 3 & Bahria Town Phase 4.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Two Locations Section -->
+        <section id="locations" class="section locations-section">
+            <div class="section-header">
+                <span class="section-subtitle">Twin-City Accessibility</span>
+                <h2 class="section-title">Our Two Convenient Locations</h2>
+                <p class="section-desc">
+                    Visit us at either of our premier branches in Rawalpindi or Islamabad. Both branches feature luxury treatment rooms, private spa suites, and dedicated bridal lounges.
+                </p>
+            </div>
+
+            <div class="locations-grid">
+                
+                <!-- Branch 1: Chaklala Scheme 3 -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <span class="location-tag">Rawalpindi Branch</span>
+                        <h3>Chaklala Scheme 3</h3>
+                    </div>
+                    <div class="location-body">
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Address</span>
+                                House#170, Street 9, Chaklala Housing Scheme 3, Rawalpindi
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Phone Contacts</span>
+                                <a href="tel:+923314555534" style="color: var(--primary-dark); font-weight: 700; text-decoration: none;">+92 331 4555534</a> | 
+                                <a href="tel:0518435359" style="color: var(--primary-dark); font-weight: 600; text-decoration: none;">051-8435359</a>
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Operating Hours</span>
+                                Contact for hours / Appointments & Walk-ins
+                            </div>
+                        </div>
+
+                        <!-- Map Visual Placeholder -->
+                        <a href="https://maps.google.com/?q=Chaklala+Scheme+3+Rawalpindi" target="_blank" class="location-map-placeholder">
+                            <div class="location-map-icon">
+                                <i class="fa-solid fa-map-pin"></i>
+                            </div>
+                            <span style="font-weight: 700; font-size: 0.95rem;">View Chaklala Branch on Map</span>
+                            <span style="font-size: 0.775rem; color: var(--text-muted);">Street 9, Scheme 3, Rawalpindi</span>
+                        </a>
+
+                        <div class="location-actions">
+                            <a href="tel:+923314555534" class="btn btn-primary" style="padding: 10px; font-size: 0.85rem;"><i class="fa-solid fa-phone"></i> Call Branch</a>
+                            <a href="https://wa.me/923314555534?text=Hi%20Moshaz%20Salon,%20I%20would%20like%20to%20book%20an%20appointment%20at%20Chaklala%20Scheme%203." target="_blank" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Branch 2: Bahria Town Phase 4 -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <span class="location-tag">Islamabad Branch</span>
+                        <h3>Bahria Town Phase 4</h3>
+                    </div>
+                    <div class="location-body">
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Address</span>
+                                Al-masoom Complex, Civic Center Bahria Town, Islamabad
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Phone Contacts</span>
+                                <a href="tel:03205083620" style="color: var(--primary-dark); font-weight: 700; text-decoration: none;">0320-5083620</a> | 
+                                <a href="tel:0512724137" style="color: var(--primary-dark); font-weight: 600; text-decoration: none;">051-2724137</a>
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <div class="location-info-text">
+                                <span class="location-info-label">Operating Hours</span>
+                                Contact for hours / Appointments & Walk-ins
+                            </div>
+                        </div>
+
+                        <!-- Map Visual Placeholder -->
+                        <a href="https://maps.google.com/?q=Civic+Center+Bahria+Town+Phase+4+Islamabad" target="_blank" class="location-map-placeholder">
+                            <div class="location-map-icon">
+                                <i class="fa-solid fa-map-pin"></i>
+                            </div>
+                            <span style="font-weight: 700; font-size: 0.95rem;">View Bahria Branch on Map</span>
+                            <span style="font-size: 0.775rem; color: var(--text-muted);">Civic Center, Bahria Phase 4</span>
+                        </a>
+
+                        <div class="location-actions">
+                            <a href="tel:03205083620" class="btn btn-primary" style="padding: 10px; font-size: 0.85rem;"><i class="fa-solid fa-phone"></i> Call Branch</a>
+                            <a href="https://wa.me/923205083620?text=Hi%20Moshaz%20Salon,%20I%20would%20like%20to%20book%20an%20appointment%20at%20Bahria%20Town%20branch." target="_blank" class="btn btn-secondary" style="padding: 10px; font-size: 0.85rem;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section testimonials-section">
+            <div class="section-header">
+                <span class="section-subtitle">Real Client Feedback</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-desc">
+                    Trusted by thousands of women across Rawalpindi and Islamabad for over 21 years.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Moshaz made my Barat day truly magical! My bridal makeup was so flawless, elegant, and light on the skin. It stayed intact through the whole event. The staff at Bahria Town branch treated me like royalty."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">FS</div>
+                        <div class="client-details">
+                            <h5>Fatima Shah</h5>
+                            <span>Bridal Client (Bahria Branch)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "I've been visiting the Chaklala Scheme 3 branch for over 5 years. Their HydraFacial gives an instant glass skin glow and their Keratin hair treatment completely revived my damaged hair."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">ST</div>
+                        <div class="client-details">
+                            <h5>Dr. Sana Tariq</h5>
+                            <span>Regular Client (Scheme 3)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Got party makeup and hair styling done for my sister's wedding. Subtle, sophisticated, yet striking! We received endless compliments all evening. Hands down the best salon in Rawalpindi."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">ZM</div>
+                        <div class="client-details">
+                            <h5>Zainab Malik</h5>
+                            <span>Party Makeup Client</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Extremely clean, hygienic environment and wonderful customer service. Their spa pedicure and custom gel nail extensions are absolute perfection. Highly recommend Moshaz!"
+                    </p>
+                    <div class="client-info">
+                        <div class="client-avatar">HC</div>
+                        <div class="client-details">
+                            <h5>Hira Chaudhry</h5>
+                            <span>Nail & Spa Regular</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact & Booking Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title" id="booking">Book Your Experience</h2>
+                <p class="section-desc">
+                    Schedule your appointment or send us an inquiry. Choose your preferred branch and service below.
+                </p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Contact Info Sidebar -->
+                <div class="contact-info-card">
+                    <h3>Contact Information</h3>
+                    <p>Have a question or want to discuss a bridal package? Call us directly or visit any of our twin branches.</p>
+
+                    <div class="branch-quick-info">
+                        <div class="b-info-box">
+                            <h5>Chaklala Scheme 3 Branch</h5>
+                            <p><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i> House#170, Street 9, Chaklala Housing Scheme 3, Rawalpindi</p>
+                            <p><i class="fa-solid fa-phone" style="color: var(--primary);"></i> +92 331 4555534 / 051-8435359</p>
+                        </div>
+
+                        <div class="b-info-box">
+                            <h5>Bahria Town Phase 4 Branch</h5>
+                            <p><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i> Al-masoom Complex, Civic Center Bahria Town, Islamabad</p>
+                            <p><i class="fa-solid fa-phone" style="color: var(--primary);"></i> 0320-5083620 / 051-2724137</p>
+                        </div>
+                    </div>
+
+                    <div class="hours-notice">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <strong>Hours:</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Contact for hours / Walk-ins & Pre-bookings Welcome</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h5 style="color: var(--primary-dark); font-size: 1rem; margin-bottom: 12px;">Social Media</h5>
+                        <div class="top-bar-social" style="justify-content: flex-start;">
+                            <a href="https://facebook.com" target="_blank" aria-label="Facebook" style="background: var(--accent); color: var(--primary-dark); width: 36px; height: 36px; font-size: 1rem;"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://instagram.com" target="_blank" aria-label="Instagram" style="background: var(--accent); color: var(--primary-dark); width: 36px; height: 36px; font-size: 1rem;"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://youtube.com" target="_blank" aria-label="YouTube" style="background: var(--accent); color: var(--primary-dark); width: 36px; height: 36px; font-size: 1rem;"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form-card">
+                    <h3>Online Booking Form</h3>
+                    <p>Fill in your details and preferred slot. Our reception will reach out to confirm.</p>
+
+                    <form id="appointmentForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label class="form-label" for="clientName">Full Name *</label>
+                                <input type="text" id="clientName" class="form-control" placeholder="Your Name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="clientPhone">Phone Number *</label>
+                                <input type="tel" id="clientPhone" class="form-control" placeholder="03XX-XXXXXXX" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="branchSelect">Select Branch *</label>
+                                <select id="branchSelect" class="form-control" required>
+                                    <option value="">-- Choose Branch --</option>
+                                    <option value="Chaklala Scheme 3 (Rawalpindi)">Chaklala Scheme 3 (Rawalpindi)</option>
+                                    <option value="Bahria Town Phase 4 (Islamabad)">Bahria Town Phase 4 (Islamabad)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="serviceSelect">Service Category *</label>
+                                <select id="serviceSelect" class="form-control" required>
+                                    <option value="">-- Choose Service --</option>
+                                    <option value="Bridal Makeup">Bridal Makeup</option>
+                                    <option value="Party / Event Makeup">Party / Event Makeup</option>
+                                    <option value="Keratin / Hair Treatment">Keratin / Hair Treatment</option>
+                                    <option value="Hair Cut, Dye & Styling">Hair Cut, Dye & Styling</option>
+                                    <option value="Signature HydraFacial">Signature HydraFacial</option>
+                                    <option value="Glowing Facials">Glowing Facials</option>
+                                    <option value="Spa Body Massage">Spa Body Massage</option>
+                                    <option value="Manicure, Pedicure & Nail Art">Manicure, Pedicure & Nail Art</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="preferredTime">Preferred Time Slot</label>
+                                <select id="preferredTime" class="form-control">
+                                    <option value="Morning (11:00 AM - 02:00 PM)">Morning (11:00 AM - 02:00 PM)</option>
+                                    <option value="Afternoon (02:00 PM - 05:00 PM)">Afternoon (02:00 PM - 05:00 PM)</option>
+                                    <option value="Evening (05:00 PM - 08:00 PM)">Evening (05:00 PM - 08:00 PM)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label class="form-label" for="clientNotes">Special Requests or Notes</label>
+                                <textarea id="clientNotes" class="form-control" placeholder="Mention event date details or preferred beautician..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            <i class="fa-regular fa-paper-plane"></i> Submit Booking Request
+                        </button>
+
+                        <div id="formSuccess" class="form-alert">
+                            <i class="fa-solid fa-circle-check" style="font-size: 1.2rem;"></i>
+                            <div>
+                                <strong>Thank you!</strong> Your appointment request has been received. Our team will contact you shortly to confirm your booking.
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col footer-about">
+                <div class="brand-logo" style="margin-bottom: 16px;">
+                    <div class="brand-icon">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <div class="brand-text-container">
+                        <span class="brand-title" style="color: #ffffff;">Moshaz</span>
+                        <span class="brand-subtitle" style="color: var(--accent);">BEAUTY SALON</span>
+                    </div>
+                </div>
+                <p>
+                    Celebrating 21+ years of luxury beauty care, exquisite bridal transformations, skin glow treatments, and hair artistry across Rawalpindi & Islamabad.
+                </p>
+                <div class="top-bar-social" style="justify-content: flex-start;">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Services</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+                    <li><a href="#locations"><i class="fa-solid fa-angle-right"></i> Locations</a></li>
+                    <li><a href="#testimonials"><i class="fa-solid fa-angle-right"></i> Testimonials</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact & Book</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Key Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Bridal Makeup</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Party Makeup</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Keratin Treatment</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> HydraFacial</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Spa Body Massage</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-angle-right"></i> Nail Extensions & Art</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Two Branches</h4>
+                
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong style="color: #ffffff;">Chaklala Scheme 3:</strong><br>
+                        House#170, Street 9, Rawalpindi<br>
+                        <a href="tel:+923314555534" style="color: var(--accent); text-decoration: none;">+92 331 4555534</a> | <a href="tel:0518435359" style="color: var(--accent); text-decoration: none;">051-8435359</a>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item" style="margin-top: 14px;">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong style="color: #ffffff;">Bahria Town Phase 4:</strong><br>
+                        Al-masoom Complex, Civic Center, Islamabad<br>
+                        <a href="tel:03205083620" style="color: var(--accent); text-decoration: none;">0320-5083620</a> | <a href="tel:0512724137" style="color: var(--accent); text-decoration: none;">051-2724137</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>
+                &copy; 2026 Moshaz Beauty Salon. All rights reserved. | 21+ Years of Excellence in Rawalpindi & Islamabad.
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <span>&bull;</span>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        if (mobileToggle && navMenu) {
+            mobileToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                const icon = mobileToggle.querySelector('i');
+                if (navMenu.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-xmark');
+                } else {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                }
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    const icon = mobileToggle.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-xmark');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+            });
+        }
+
+        // Service Filter Tabs Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                serviceCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filterValue === 'all' || filterValue === category) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Appointment Booking Form Handling
+        const appointmentForm = document.getElementById('appointmentForm');
+        const formSuccess = document.getElementById('formSuccess');
+
+        if (appointmentForm) {
+            appointmentForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (formSuccess) {
+                    formSuccess.style.display = 'flex';
+                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+                setTimeout(() => {
+                    appointmentForm.reset();
+                }, 1000);
+            });
+        }
+
+        // Set default minimum date to today in datepicker
+        const dateInput = document.getElementById('preferredDate');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+        }
+    </script>
+</body>
+</html>
